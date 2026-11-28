@@ -1,0 +1,28 @@
+# Python bytecode and tooling
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+mic-test.py
+# Local virtual environments
+.venv/
+venv/
+.nenv/
+env/
+
+# Local configuration and generated files
+.env
+.env.*
+*.log
+
+# Model and application artifacts
+models/
+outputs/
+audio.wav
+*.pt
+*.pth
+*.onnx
