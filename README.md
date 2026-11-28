@@ -21,4 +21,4 @@ pip install -r requirments.txt
 
 ## Pipeline
 
-['/home/thanachat/Thai-Speech-to-text/Asset /shapes at 26-11-28 23.55.33.png']
+![Pipeline](assets/pipeline.png)
